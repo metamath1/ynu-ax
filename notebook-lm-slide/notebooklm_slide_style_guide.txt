@@ -1,0 +1,65 @@
+slide_style_guide:
+  theme_concept:
+    name: "Engineering Sketch & Watercolor"
+    description: "청사진(Blueprint)의 기술적 느낌과 손으로 그린 일러스트의 따뜻함이 결합된 하이브리드 스타일"
+    mood: ["Professional", "Educational", "Organic", "Warm", "Structured"]
+
+  visual_elements:
+    background:
+      color: "Off-white / Light Cream (#F9F7F2)"
+      texture: "Subtle paper grain or watercolor paper texture"
+    illustration_style:
+      type: "Hand-drawn line art with watercolor shading"
+      character_design: "Friendly, minimalist robot characters with yellow safety helmets"
+      metaphor_objects: ["Blueprints", "Gears", "Rulers", "Hammers", "Safety harnesses", "Washi tape"]
+    connectors:
+      style: "Dotted or hand-drawn arrows and lines"
+      purpose: "Representing data flow or conceptual hierarchy"
+
+  color_palette:
+    primary:
+      - name: "Safety Orange"
+        hex: "#E67E22"
+        usage: "Emphasis, harness concepts, key action points"
+    secondary:
+      - name: "Blueprint Blue"
+        hex: "#3498DB"
+        usage: "Technical diagrams, context windows, background blueprints"
+    neutral:
+      - name: "Charcoal Gray"
+        hex: "#2C3E50"
+        usage: "Main text, line art outlines"
+      - name: "Soft Gray"
+        hex: "#BDC3C7"
+        usage: "Secondary details, subtle shadows"
+
+  typography:
+    headings:
+      font_family: "Modern Sans-serif (e.g., Pretendard, Apple SD Gothic Neo)"
+      weight: "Bold"
+      color: "#000000"
+    body_text:
+      font_family: "Clean Sans-serif"
+      weight: "Regular"
+      color: "#2C3E50"
+    annotations:
+      font_family: "Handwriting or Script font"
+      style: "Italicized look to mimic manual notes"
+      usage: "Quotes, side notes, labels on diagrams"
+
+  layout_principles:
+    composition: "Organic but balanced; avoid rigid grid alignment"
+    white_space: "Generous use of margins to prevent visual clutter"
+    information_hierarchy:
+      - "Bold main headline centered or top-left"
+      - "Visual metaphor in the center or following a flow"
+      - "Supporting text placed in 'sticky note' or 'callout' formats"
+
+  graphical_components:
+    infographic_types:
+      - "Concentric circles for layered concepts"
+      - "Step-ladder/Staircase for evolutionary history"
+      - "Annotated blueprints for system architecture"
+    callouts:
+      - "Hand-drawn boxes with rounded corners"
+      - "Post-it note style for quotes or key summaries"
